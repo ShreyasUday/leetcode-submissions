@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ShreyasUday/leetcode-submissions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/ShreyasUday/leetcode-submissions/tree/master/2301-match-substring-after-replacement) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/ShreyasUday/leetcode-submissions/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3983-subsequence-after-one-replacement](https://github.com/ShreyasUday/leetcode-submissions/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/ShreyasUday/leetcode-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/ShreyasUday/leetcode-submissions/tree/master/0658-find-k-closest-elements) |
 | [0881-boats-to-save-people](https://github.com/ShreyasUday/leetcode-submissions/tree/master/0881-boats-to-save-people) |
+| [3983-subsequence-after-one-replacement](https://github.com/ShreyasUday/leetcode-submissions/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
